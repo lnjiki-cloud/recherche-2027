@@ -14,3 +14,6 @@
 | 2026-12-11 | Michael Page (clients divers) | Chef de Projet Transformateurs Haute Tension, Responsable Transformation Finance, Responsable Transformation ERP | Paris 1er, Saint-Ouen-l'Aumône, Pantin | alerte Cadremploi | hors cible : technique, finance ou ERP, ou niveau chef de projet |
 | 2026-12-11 | COVEA | Lead Transformation Data | Le Mans | alerte Cadremploi | hors géographie, télétravail non précisé ; data |
 | 2026-12-11 | AIRBUS | SAP EWM Warehouse Transformation Manager | Toulouse | alerte Cadremploi | technique (SAP), hors géographie |
+| 2026-12-11 | METRO | Directeur Adjoint Expérience Client | Trappes | https://to.indeed.com/aach9hcwpkwl | score 51 : poste d'adjoint de magasin (Halles), objectifs de chiffre d'affaires, culture commerce et gastronomie ; pas de direction de l'expérience client |
+| 2026-12-11 | Hitachi Rail GTS France | Program Manager / Directeur de programme | Vélizy-Villacoublay | https://to.indeed.com/aa4g4nk8nhrm | exclusion : anglais courant indispensable, environnement logiciel et DevOps |
+| 2026-12-11 | Dellen | Directeur général société SaaS BtoB | Vélizy-Villacoublay | https://to.indeed.com/aanrxlkxhtqx | non noté : direction générale d'éditeur SaaS, hors cible |
