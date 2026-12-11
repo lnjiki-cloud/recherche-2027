@@ -17,3 +17,4 @@
 | 2026-12-11 | METRO | Directeur Adjoint Expérience Client | Trappes | https://to.indeed.com/aach9hcwpkwl | score 51 : poste d'adjoint de magasin (Halles), objectifs de chiffre d'affaires, culture commerce et gastronomie ; pas de direction de l'expérience client |
 | 2026-12-11 | Hitachi Rail GTS France | Program Manager / Directeur de programme | Vélizy-Villacoublay | https://to.indeed.com/aa4g4nk8nhrm | exclusion : anglais courant indispensable, environnement logiciel et DevOps |
 | 2026-12-11 | Dellen | Directeur général société SaaS BtoB | Vélizy-Villacoublay | https://to.indeed.com/aanrxlkxhtqx | non noté : direction générale d'éditeur SaaS, hors cible |
+| 2026-12-11 | Elitis Search | Directeur Conseil en stratégie IA & Data Science | Puteaux (La Défense) | https://www.cadremploi.fr/emploi/detail_offre?offreId=156591673902954893 | score 55 : business development d'offres Data Science et architecture data, bon niveau d'anglais demandé |
