@@ -1,0 +1,16 @@
+# Journal des offres vues et écartées
+
+| Date | Entreprise | Poste | Lieu | Lien | Raison |
+|---|---|---|---|---|---|
+| 2026-12-11 | CEGEDIM | Head of AI Transformation | Boulogne-Billancourt | https://to.indeed.com/aa8gffsd6ybz | exclusion : profil technique exigé (10 à 15 ans de développement logiciel, tech lead ou CTO, maîtrise LLM, RAG, CI/CD) |
+| 2026-12-11 | Thales | Responsable Formation | Élancourt | https://to.indeed.com/aatk9h44gxnr | score 42 : formation technique produits optroniques, connaissances en optronique et Rise/Storyline exigées, pas d'équipe à manager, interventions à l'international |
+| 2026-12-11 | BH Recrutement (client non nommé) | Directeur associé, agence informatique | Nanterre | https://to.indeed.com/aa24qbkqtg2g | exclusion : apport en capital demandé, profil commercial TPE/PME, 42 k€ fixe |
+| 2026-12-11 | KPMG | Consultant Senior Manager Transformation Digitale | Courbevoie | https://to.indeed.com/aahr6rzqm242 | exclusion : poste de consultant |
+| 2026-12-11 | KPMG | Consultant Manager (Tech M&A, Performance secteur public) | Courbevoie | https://to.indeed.com/aa686cjxrcy4 | exclusion : poste de consultant |
+| 2026-12-11 | Wavestone | Consultant confirmé AI transformation | Puteaux | https://to.indeed.com/aavml29r4sn6 | exclusion : poste de consultant |
+| 2026-12-11 | Groupe BPCE | Chef de Projet Transformation Digitale et Conduite du Changement | Paris | https://to.indeed.com/aabz8dzsfd76 | niveau inférieur à la cible (chef de projet), non noté en détail |
+| 2026-12-11 | PRIMAGAZ | Chef de projet transformation | Courbevoie | https://to.indeed.com/aals69tmwqtm | niveau inférieur à la cible (chef de projet), non noté en détail |
+| 2026-12-11 | ELITIS | Manager Conseil Stratégie IA & Industrie | Hauts-de-Seine | alerte Cadremploi | niveau Manager en cabinet de conseil (exclu par la cible) |
+| 2026-12-11 | Michael Page (clients divers) | Chef de Projet Transformateurs Haute Tension, Responsable Transformation Finance, Responsable Transformation ERP | Paris 1er, Saint-Ouen-l'Aumône, Pantin | alerte Cadremploi | hors cible : technique, finance ou ERP, ou niveau chef de projet |
+| 2026-12-11 | COVEA | Lead Transformation Data | Le Mans | alerte Cadremploi | hors géographie, télétravail non précisé ; data |
+| 2026-12-11 | AIRBUS | SAP EWM Warehouse Transformation Manager | Toulouse | alerte Cadremploi | technique (SAP), hors géographie |
