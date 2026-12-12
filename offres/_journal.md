@@ -18,3 +18,8 @@
 | 2026-12-11 | Hitachi Rail GTS France | Program Manager / Directeur de programme | Vélizy-Villacoublay | https://to.indeed.com/aa4g4nk8nhrm | exclusion : anglais courant indispensable, environnement logiciel et DevOps |
 | 2026-12-11 | Dellen | Directeur général société SaaS BtoB | Vélizy-Villacoublay | https://to.indeed.com/aanrxlkxhtqx | non noté : direction générale d'éditeur SaaS, hors cible |
 | 2026-12-11 | Elitis Search | Directeur Conseil en stratégie IA & Data Science | Puteaux (La Défense) | https://www.cadremploi.fr/emploi/detail_offre?offreId=156591673902954893 | score 55 : business development d'offres Data Science et architecture data, bon niveau d'anglais demandé |
+| 2026-12-12 | Natixis CIB | Directeur Transformation IA | Paris 13e | https://to.indeed.com/aawxgdbxnzqb | exclusion : anglais niveau C1 exigé ; poste très proche de la cible par ailleurs (programme IA, Lab IA, Product Owners, COMEX) |
+| 2026-12-12 | KPMG | Senior Manager / Directeur Digital Customer | Courbevoie (La Défense) | https://to.indeed.com/aal4vtdlvxnt | exclusion : anglais courant ; programmes CRM Salesforce / Dynamics 365 |
+| 2026-12-12 | COLNEY FESSARD DE FOUCAULT | Dir Transformation Digitale / CIO | Toute France | alerte Cadremploi du 11/12/2026 | hors cible : poste de DSI (CIO) |
+| 2026-12-12 | FSC Executive Search | Directeur de Programmes Tertiaire | Île-de-France | alerte Cadremploi du 11/12/2026 | non ouvert : programmes immobiliers tertiaires (promotion, construction) d'après l'intitulé ; lien de suivi hors domaines autorisés |
+| 2026-12-12 | WISE RH / BERGAM PARTNERS | Manager / Principal Conseil ; Consultant interne Stratégie & Transformation | Puteaux, Paris | alertes Cadremploi du 11/12/2026 | exclusion : postes de manager ou de consultant |
