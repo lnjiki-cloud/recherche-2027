@@ -11,7 +11,7 @@
 - Repérée le : 11 décembre 2026
 
 ## Notation
-76/100 (adéquation 31/40, management 14/20, réalisations 13/20, localisation 9/10, rémunération 9/10). Proposée à Léo, non préparée automatiquement (moins de 80).
+76/100, préparée à la demande de Léo le 12 décembre 2026. Voir candidatures/2026-12-11_elitis-search_senior-manager-directeur-conseil-strategie-operationnelle/analyse.md
 Poste de direction en cabinet (axe 5), excellence opérationnelle et transformation, très proche de ton titre de CV ; encadrement de consultants, gestion des compétences et des carrières.
 Écarts : « grandes Écoles de commerce ou d'ingénieur » (non) ; « vous avez ouvert de nouveaux clients et savez démontrer ces activités commerciales » (rien de chiffré) ; poste orienté vers une association : vérifier qu'aucun apport en capital n'est demandé (exclusion).
 
