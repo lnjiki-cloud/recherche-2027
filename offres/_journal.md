@@ -23,3 +23,4 @@
 | 2026-12-12 | COLNEY FESSARD DE FOUCAULT | Dir Transformation Digitale / CIO | Toute France | alerte Cadremploi du 11/12/2026 | hors cible : poste de DSI (CIO) |
 | 2026-12-12 | FSC Executive Search | Directeur de Programmes Tertiaire | Île-de-France | alerte Cadremploi du 11/12/2026 | non ouvert : programmes immobiliers tertiaires (promotion, construction) d'après l'intitulé ; lien de suivi hors domaines autorisés |
 | 2026-12-12 | WISE RH / BERGAM PARTNERS | Manager / Principal Conseil ; Consultant interne Stratégie & Transformation | Puteaux, Paris | alertes Cadremploi du 11/12/2026 | exclusion : postes de manager ou de consultant |
+| 2026-12-13 | CGI | Directeur(trice) Conseil Data & IA | Paris | https://to.indeed.com/aavd7gl2n4st | exclusion : anglais courant C1 minimum ; missions Data & IA en conseil exigées |
