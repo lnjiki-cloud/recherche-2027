@@ -24,3 +24,8 @@
 | 2026-12-12 | FSC Executive Search | Directeur de Programmes Tertiaire | Île-de-France | alerte Cadremploi du 11/12/2026 | non ouvert : programmes immobiliers tertiaires (promotion, construction) d'après l'intitulé ; lien de suivi hors domaines autorisés |
 | 2026-12-12 | WISE RH / BERGAM PARTNERS | Manager / Principal Conseil ; Consultant interne Stratégie & Transformation | Puteaux, Paris | alertes Cadremploi du 11/12/2026 | exclusion : postes de manager ou de consultant |
 | 2026-12-13 | CGI | Directeur(trice) Conseil Data & IA | Paris | https://to.indeed.com/aavd7gl2n4st | exclusion : anglais courant C1 minimum ; missions Data & IA en conseil exigées |
+| 2026-12-14 | Michael Page | Directeur de la Transformation, filiale industrielle | Lille | alerte Cadremploi du 14/12/2026 | hors zone : Lille, télétravail non indiqué |
+| 2026-12-14 | Michael Page | Directeur de Projets SI, AMOA & Transformation | Paris 1er | alerte Cadremploi du 14/12/2026 | non ouvert : intitulé orienté SI (DSI) ; lien de suivi hors domaines autorisés ; à revoir si Léo le souhaite |
+| 2026-12-14 | Groupe Waterair ; Mutuelle Intériale ; Airbus | Chef de projet transformation ; Chargé de transformation IA ; Tech Data Customer Delivery Transformation Leader | Genas, Seppois-le-Bas, Villeneuve-d'Ascq, Toulouse | alerte Cadremploi du 14/12/2026 | hors zone et niveau inférieur à la cible |
+| 2026-12-14 | CGI | Transformation SAP | Île-de-France | Indeed | exclusion : poste technique SAP |
+| 2026-12-14 | Flying Whales | Directeur des opérations | Suresnes | Indeed | hors cible : opérations industrielles aéronautiques |
