@@ -29,3 +29,6 @@
 | 2026-12-14 | Groupe Waterair ; Mutuelle Intériale ; Airbus | Chef de projet transformation ; Chargé de transformation IA ; Tech Data Customer Delivery Transformation Leader | Genas, Seppois-le-Bas, Villeneuve-d'Ascq, Toulouse | alerte Cadremploi du 14/12/2026 | hors zone et niveau inférieur à la cible |
 | 2026-12-14 | CGI | Transformation SAP | Île-de-France | Indeed | exclusion : poste technique SAP |
 | 2026-12-14 | Flying Whales | Directeur des opérations | Suresnes | Indeed | hors cible : opérations industrielles aéronautiques |
+| 2026-12-15 | Togepi (fintech cliente) | Direction Customer Operations / Head of Customer Operations & Revenue | Paris 17e | https://to.indeed.com/aab8cx6kjh9r | exclusion : excellent niveau d'anglais indispensable ; passage en cabinet de conseil en stratégie (type McKinsey, BCG, Bain) exigé |
+| 2026-12-15 | Bouygues Construction | Directeur de Programmes Adjoint | Boulogne-Billancourt | https://to.indeed.com/aa4lgcrctrzw | hors cible : programmes immobiliers (construction) d'après l'intitulé et l'entreprise |
+| 2026-12-15 | Michael Page ; Safran ; LHH | Directeur des opérations (industriel), Architecte d'entreprise, postes divers | Neuville-sur-Oise, 92 | alertes Cadremploi du 14/12/2026 | hors cible : industriel, technique ou niveau inférieur |
