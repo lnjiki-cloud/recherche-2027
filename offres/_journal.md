@@ -32,3 +32,6 @@
 | 2026-12-15 | Togepi (fintech cliente) | Direction Customer Operations / Head of Customer Operations & Revenue | Paris 17e | https://to.indeed.com/aab8cx6kjh9r | exclusion : excellent niveau d'anglais indispensable ; passage en cabinet de conseil en stratégie (type McKinsey, BCG, Bain) exigé |
 | 2026-12-15 | Bouygues Construction | Directeur de Programmes Adjoint | Boulogne-Billancourt | https://to.indeed.com/aa4lgcrctrzw | hors cible : programmes immobiliers (construction) d'après l'intitulé et l'entreprise |
 | 2026-12-15 | Michael Page ; Safran ; LHH | Directeur des opérations (industriel), Architecte d'entreprise, postes divers | Neuville-sur-Oise, 92 | alertes Cadremploi du 14/12/2026 | hors cible : industriel, technique ou niveau inférieur |
+| 2026-12-16 | Morgan Philips Executive Search | Responsable SI Finance et Transformation | Saint-Ouen | alerte Cadremploi du 16/12/2026 | hors cible : poste SI (DSI) d'après l'intitulé |
+| 2026-12-16 | COVEA | Lead Transformation Data | Le Mans | alerte Cadremploi du 15/12/2026 | hors zone et orienté data |
+| 2026-12-16 | RCV Conseil ; Achil ; LHH | Chef de projet nucléaire, délégué, chargé d'études | 92, 95 | alertes Cadremploi du 15 et 16/12/2026 | hors cible : technique ou niveau inférieur |
