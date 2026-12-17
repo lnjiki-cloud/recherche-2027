@@ -35,3 +35,6 @@
 | 2026-12-16 | Morgan Philips Executive Search | Responsable SI Finance et Transformation | Saint-Ouen | alerte Cadremploi du 16/12/2026 | hors cible : poste SI (DSI) d'après l'intitulé |
 | 2026-12-16 | COVEA | Lead Transformation Data | Le Mans | alerte Cadremploi du 15/12/2026 | hors zone et orienté data |
 | 2026-12-16 | RCV Conseil ; Achil ; LHH | Chef de projet nucléaire, délégué, chargé d'études | 92, 95 | alertes Cadremploi du 15 et 16/12/2026 | hors cible : technique ou niveau inférieur |
+| 2026-12-17 | Savane Group ; AMI Consulting | Directeur de projet transformation IT ; Directeur de projet transformation SI Télécoms B2B | Ivry-sur-Seine, Neuilly-sur-Seine | Indeed | hors cible : transformation SI (DSI) ; AMI Consulting probablement poste de consultant |
+| 2026-12-17 | Veolia | PPM IT / IT Portfolio & Performance Manager | Limay | Indeed | hors cible : poste DSI |
+| 2026-12-17 | Michael Page ; WISE RH | Responsable Recrutement et Développement RH ; Product Owner ; Manager / Principal | 92 | alertes Cadremploi du 16 et 17/12/2026 | hors cible : RH recrutement, technique ou consultant |
