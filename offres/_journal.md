@@ -38,3 +38,6 @@
 | 2026-12-17 | Savane Group ; AMI Consulting | Directeur de projet transformation IT ; Directeur de projet transformation SI Télécoms B2B | Ivry-sur-Seine, Neuilly-sur-Seine | Indeed | hors cible : transformation SI (DSI) ; AMI Consulting probablement poste de consultant |
 | 2026-12-17 | Veolia | PPM IT / IT Portfolio & Performance Manager | Limay | Indeed | hors cible : poste DSI |
 | 2026-12-17 | Michael Page ; WISE RH | Responsable Recrutement et Développement RH ; Product Owner ; Manager / Principal | 92 | alertes Cadremploi du 16 et 17/12/2026 | hors cible : RH recrutement, technique ou consultant |
+| 2026-12-18 | LCL | Coach Agile, Pilote de Transformation | Villejuif | alerte Cadremploi du 17/12/2026 | hors cible : niveau inférieur (coach), hors zone prioritaire |
+| 2026-12-18 | Skaelia | Directeur de BU Data & IA, Responsable d'agence IA & Data, Responsable Practice Data / IA, Directeur de l'offre IT | Paris, Puteaux | Indeed | non retenue : ESN orientée data et IT technique, annonces anciennes (mars et octobre 2026) |
+| 2026-12-18 | Sharp DX ; Easyteam ; KPMG | PMO Opérations ; Ingénieur réseau ; Consultants | Paris, 92 | Indeed et alertes Cadremploi | hors cible : niveau inférieur, technique ou consultant |
