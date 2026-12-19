@@ -41,3 +41,7 @@
 | 2026-12-18 | LCL | Coach Agile, Pilote de Transformation | Villejuif | alerte Cadremploi du 17/12/2026 | hors cible : niveau inférieur (coach), hors zone prioritaire |
 | 2026-12-18 | Skaelia | Directeur de BU Data & IA, Responsable d'agence IA & Data, Responsable Practice Data / IA, Directeur de l'offre IT | Paris, Puteaux | Indeed | non retenue : ESN orientée data et IT technique, annonces anciennes (mars et octobre 2026) |
 | 2026-12-18 | Sharp DX ; Easyteam ; KPMG | PMO Opérations ; Ingénieur réseau ; Consultants | Paris, 92 | Indeed et alertes Cadremploi | hors cible : niveau inférieur, technique ou consultant |
+| 2026-12-19 | COVEA | Coach en transformation | Paris 1er | alerte Cadremploi du 18/12/2026 | hors cible : niveau inférieur (coach) |
+| 2026-12-19 | Carglass ; Swiss Life ; Thales | Responsable CDG masse salariale et transformation ; PMO sénior ; PMO senior | Courbevoie, Puteaux, Vélizy | Indeed | hors cible : contrôle de gestion ou PMO, niveau inférieur |
+| 2026-12-19 | SpeedPark x Games Factory | Directeur de Site Itinérant, Transition & Excellence Opérationnelle | Paris | Indeed | hors cible : direction de sites de loisirs itinérante |
+| 2026-12-19 | Michael Page ; ADVISIA RH | DAF, RAF, Responsable Qualité, chargé de projet industriel | Paris, 92 | alertes Cadremploi du 18 et 19/12/2026 | hors cible : finance, qualité ou industriel |
