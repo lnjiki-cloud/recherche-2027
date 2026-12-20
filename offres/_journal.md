@@ -45,3 +45,6 @@
 | 2026-12-19 | Carglass ; Swiss Life ; Thales | Responsable CDG masse salariale et transformation ; PMO sénior ; PMO senior | Courbevoie, Puteaux, Vélizy | Indeed | hors cible : contrôle de gestion ou PMO, niveau inférieur |
 | 2026-12-19 | SpeedPark x Games Factory | Directeur de Site Itinérant, Transition & Excellence Opérationnelle | Paris | Indeed | hors cible : direction de sites de loisirs itinérante |
 | 2026-12-19 | Michael Page ; ADVISIA RH | DAF, RAF, Responsable Qualité, chargé de projet industriel | Paris, 92 | alertes Cadremploi du 18 et 19/12/2026 | hors cible : finance, qualité ou industriel |
+| 2026-12-20 | MBDA | Coordinateur transformation IA au profit des métiers de l'ingénierie | Hauts-de-Seine | https://www.cadremploi.fr/emploi/detail_offre?offreId=156593425001953613 | score 50 environ : diplôme d'ingénieur et solide expérience en conception technique ou développement exigés, environnement industriel, rôle de coordination sans management ; volet adoption IA intéressant mais poste technique |
+| 2026-12-20 | Michael Page | Directeur de la Transformation | Lens | alerte Cadremploi du 19/12/2026 | hors zone |
+| 2026-12-20 | Caisse d'Epargne ; Flying Tiger | Directeur Solutions Paiements Clients ; Directeur Retail France | Paris | Indeed | hors cible : produits de paiement, direction retail |
